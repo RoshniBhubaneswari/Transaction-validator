@@ -1,4 +1,9 @@
 {
+  
+    "engines":{
+      "node": "22.19.0"
+    },
+  
   "name": "transaction-data-validator",
   "version": "1.0.0",
   "private": true,
